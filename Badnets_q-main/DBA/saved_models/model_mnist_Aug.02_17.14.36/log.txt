@@ -1,0 +1,6 @@
+current path: saved_models/model_mnist_Aug.02_17.14.36
+Loading data
+build_classes_dict done
+train loaders done
+get poison test loader
+load data done
